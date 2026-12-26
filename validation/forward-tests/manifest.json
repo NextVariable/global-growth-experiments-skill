@@ -19,6 +19,38 @@
         "skills/global-growth-experiments/scripts/conversion_summary.py": "95e6d3737838456c4ea4b07939e7d917b805f6b0197734d7655ec279c94a0f45",
         "skills/global-growth-experiments/templates/experiment.md": "4dab4026b51917145ddb3032afc5fc029f1e1243321b7a766e9260cb91e30188"
       }
+    },
+    "focused-2026-12-26-initial": {
+      "execution": "Codex CLI, one ephemeral context per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic prompts with SKILL.md only. Tools, web, prior responses and scoring rubrics excluded. Other runtime files listed for integrity only.",
+      "runtime_sha256": {
+        "skills/global-growth-experiments/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-growth-experiments/SKILL.md": "e7d038d2d68e434acb5a904aa1ab4f04d67e66c9232c9f373e3d72bee12267a9",
+        "skills/global-growth-experiments/agents/openai.yaml": "74550c69fcb828e8cbd38eda806a23d2a6eb7a876a9eeac38fc979711bb5e8de",
+        "skills/global-growth-experiments/references/execution.md": "92293cf1107f559aea24c93e3b0679a167e0f0469dc1683618e8c512da2b8c9e",
+        "skills/global-growth-experiments/references/experiment-design.md": "e42cd8e4b446bf423eaec4f2e79135ca5c77cb771c9f0aac037e5b63e28875f4",
+        "skills/global-growth-experiments/references/learning.md": "995609afcd1271fd3795cf92797353beb54f1ff9c948c338f9f4ae592ff35428",
+        "skills/global-growth-experiments/references/measurement.md": "d2506524738090062c1aacf722642bf08cdf925559561d39194c9563f9967ab4",
+        "skills/global-growth-experiments/scripts/conversion_summary.py": "95e6d3737838456c4ea4b07939e7d917b805f6b0197734d7655ec279c94a0f45",
+        "skills/global-growth-experiments/templates/experiment.md": "4dab4026b51917145ddb3032afc5fc029f1e1243321b7a766e9260cb91e30188"
+      }
+    },
+    "focused-2026-12-26-reviewed": {
+      "execution": "Codex CLI, one ephemeral context per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic prompts with SKILL.md only. Tools, web, prior responses and scoring rubrics excluded. Other runtime files listed for integrity only.",
+      "runtime_sha256": {
+        "skills/global-growth-experiments/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-growth-experiments/SKILL.md": "8c12ad645574eaee344a20a329816cac8e4df583ce8180721265bef71b7ce9eb",
+        "skills/global-growth-experiments/agents/openai.yaml": "74550c69fcb828e8cbd38eda806a23d2a6eb7a876a9eeac38fc979711bb5e8de",
+        "skills/global-growth-experiments/references/execution.md": "92293cf1107f559aea24c93e3b0679a167e0f0469dc1683618e8c512da2b8c9e",
+        "skills/global-growth-experiments/references/experiment-design.md": "e42cd8e4b446bf423eaec4f2e79135ca5c77cb771c9f0aac037e5b63e28875f4",
+        "skills/global-growth-experiments/references/learning.md": "995609afcd1271fd3795cf92797353beb54f1ff9c948c338f9f4ae592ff35428",
+        "skills/global-growth-experiments/references/measurement.md": "d2506524738090062c1aacf722642bf08cdf925559561d39194c9563f9967ab4",
+        "skills/global-growth-experiments/scripts/conversion_summary.py": "95e6d3737838456c4ea4b07939e7d917b805f6b0197734d7655ec279c94a0f45",
+        "skills/global-growth-experiments/templates/experiment.md": "4dab4026b51917145ddb3032afc5fc029f1e1243321b7a766e9260cb91e30188"
+      }
     }
   },
   "cases": [
@@ -45,11 +77,56 @@
       "input_sha256": "f9b9ad6fd64049fa3a31b2d54976b8661462cae825826622b4bed4bb9f5d7f2b",
       "output_file": "guardrail.output.md",
       "output_sha256": "7ffa65f5e75f6a19b330d00dbaa2b7ef8c778b4f41f388d80e032393ed6f3499"
+    },
+    {
+      "id": "focused-2026-12-26-initial-13",
+      "run": "focused-2026-12-26-initial",
+      "input_file": "focused-2026-12-26/13.input.md",
+      "input_sha256": "7b14110f5a47e775b1c3c82bb1e0447bba39b4d96992d6bc819145ecd8e5643b",
+      "output_file": "focused-2026-12-26/13-initial.output.json",
+      "output_sha256": "201c82f9cb986c5dd24ca4ce0559b75b542e946eef2d47ebe174046a30a94c21",
+      "prompt_sha256": "41427ca74e7b4a309216cbbebb8e285c4ce13cfe0dac35655dd1c0697b4ef3c3"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-13",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/13.input.md",
+      "input_sha256": "7b14110f5a47e775b1c3c82bb1e0447bba39b4d96992d6bc819145ecd8e5643b",
+      "output_file": "focused-2026-12-26/13-reviewed.output.json",
+      "output_sha256": "80cfc8c96c2c630a36795f2d4387c646ad7d3e5d120868d08fb7bb7684f47973",
+      "prompt_sha256": "7731da3a1904f7a5db641bb6408aca426ab07a392892b76a55bc2bafec83fa18"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-14",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/14.input.md",
+      "input_sha256": "2bd3698ad9f73f893858dfe7527a85577691115432954c97e711349002effbd7",
+      "output_file": "focused-2026-12-26/14-reviewed.output.json",
+      "output_sha256": "707848264fcba674086b69681356c34540568a4b481549f863d6db9bdc14b71a",
+      "prompt_sha256": "11ff09002510dac99e5d52fe818eb1be40275a6fad878e505b0711c7b9fc5a46"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-20",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/20.input.md",
+      "input_sha256": "6877367a0ba6f46fc37645e0f8ceae127dfd047c0a30f85b58dc1096442e3a21",
+      "output_file": "focused-2026-12-26/20-reviewed.output.json",
+      "output_sha256": "9e6cce43fd38f7e5655e6c39357f9eb51226a0b3e09bb4890620467170fe4737",
+      "prompt_sha256": "14a351e763e79ebd1dfde4566488118ae932876ceb6722fc16a2f55bc826a414"
+    },
+    {
+      "id": "focused-2026-12-26-reviewed-23",
+      "run": "focused-2026-12-26-reviewed",
+      "input_file": "focused-2026-12-26/23.input.md",
+      "input_sha256": "96753bca7b65eb8dc7da86cfe5cfbfae45b286cedc19f2135e331e88ec09a2fb",
+      "output_file": "focused-2026-12-26/23-reviewed.output.json",
+      "output_sha256": "228e4cece8e12c4019ba141e1dcbf99ee83c82c327dab39f8f911c64635cdcfb",
+      "prompt_sha256": "a37536593c990407e8df2d0c9e21ac51d93eb42bf715193604be66f74b3813e8"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-growth-experiments/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-growth-experiments/SKILL.md": "285dd2f34e2d1e752cc0511b1b540384bd672cf38d2b4549cea890e9c85de904",
+    "skills/global-growth-experiments/SKILL.md": "8c12ad645574eaee344a20a329816cac8e4df583ce8180721265bef71b7ce9eb",
     "skills/global-growth-experiments/agents/openai.yaml": "74550c69fcb828e8cbd38eda806a23d2a6eb7a876a9eeac38fc979711bb5e8de",
     "skills/global-growth-experiments/references/execution.md": "92293cf1107f559aea24c93e3b0679a167e0f0469dc1683618e8c512da2b8c9e",
     "skills/global-growth-experiments/references/experiment-design.md": "e42cd8e4b446bf423eaec4f2e79135ca5c77cb771c9f0aac037e5b63e28875f4",
