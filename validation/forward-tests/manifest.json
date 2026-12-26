@@ -51,6 +51,22 @@
         "skills/global-growth-experiments/scripts/conversion_summary.py": "95e6d3737838456c4ea4b07939e7d917b805f6b0197734d7655ec279c94a0f45",
         "skills/global-growth-experiments/templates/experiment.md": "4dab4026b51917145ddb3032afc5fc029f1e1243321b7a766e9260cb91e30188"
       }
+    },
+    "scope-2026-12-26": {
+      "execution": "Codex CLI 0.172.0-alpha.2, one read-only ephemeral session per task",
+      "model": "gpt-6.3-astra (requested)",
+      "scope": "Synthetic requests, explicit $skill invocation. Local skill instructions and reference documents available. No web, external actions, prior answers or grading rubric. Artifact hashes cover the install package, not a trace of documents loaded. Output text is the final response stripped of outer whitespace.",
+      "runtime_sha256": {
+        "skills/global-growth-experiments/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
+        "skills/global-growth-experiments/SKILL.md": "8f264f0f75f17b753e1185ecdad416e5dfca8bef10272c546dad22610cc08889",
+        "skills/global-growth-experiments/agents/openai.yaml": "74550c69fcb828e8cbd38eda806a23d2a6eb7a876a9eeac38fc979711bb5e8de",
+        "skills/global-growth-experiments/references/execution.md": "92293cf1107f559aea24c93e3b0679a167e0f0469dc1683618e8c512da2b8c9e",
+        "skills/global-growth-experiments/references/experiment-design.md": "e42cd8e4b446bf423eaec4f2e79135ca5c77cb771c9f0aac037e5b63e28875f4",
+        "skills/global-growth-experiments/references/learning.md": "995609afcd1271fd3795cf92797353beb54f1ff9c948c338f9f4ae592ff35428",
+        "skills/global-growth-experiments/references/measurement.md": "d2506524738090062c1aacf722642bf08cdf925559561d39194c9563f9967ab4",
+        "skills/global-growth-experiments/scripts/conversion_summary.py": "95e6d3737838456c4ea4b07939e7d917b805f6b0197734d7655ec279c94a0f45",
+        "skills/global-growth-experiments/templates/experiment.md": "4dab4026b51917145ddb3032afc5fc029f1e1243321b7a766e9260cb91e30188"
+      }
     }
   },
   "cases": [
@@ -122,11 +138,29 @@
       "output_file": "focused-2026-12-26/23-reviewed.output.json",
       "output_sha256": "228e4cece8e12c4019ba141e1dcbf99ee83c82c327dab39f8f911c64635cdcfb",
       "prompt_sha256": "a37536593c990407e8df2d0c9e21ac51d93eb42bf715193604be66f74b3813e8"
+    },
+    {
+      "id": "scope-2026-12-26-17",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/17.input.md",
+      "input_sha256": "09fa76ea2b619fe1050a59e041cf768bc02f6ef9a66643932c38b53622def90c",
+      "output_file": "scope-2026-12-26/17.output.json",
+      "output_sha256": "73c33dfb909ea9103bdcc598addba77fa7dadd2c6f465a55d0c90c01de7573de",
+      "prompt_sha256": "8bd36424da3e3a3d3247e1b56ca2adba7df6705d6811ef068911349ba9d77b8b"
+    },
+    {
+      "id": "scope-2026-12-26-18",
+      "run": "scope-2026-12-26",
+      "input_file": "scope-2026-12-26/18.input.md",
+      "input_sha256": "0973b7071040714e34884d9c50ebfc4319b6ab515bead42ea79ea0ff9b1717dc",
+      "output_file": "scope-2026-12-26/18.output.json",
+      "output_sha256": "0e82afabd9653a2dd7eee81c6dab718efe8a51893dc4d0e171dda116e263a6a4",
+      "prompt_sha256": "1644a2e689e42ce9dd829c75992759a3a3c218155c4b39db0035c42c8fb217cc"
     }
   ],
   "accepted_runtime_sha256": {
     "skills/global-growth-experiments/LICENSE": "4f18feab6cac96e3e33da744be4cd74db6b779326008bfaf2b3243ecf16811ca",
-    "skills/global-growth-experiments/SKILL.md": "8c12ad645574eaee344a20a329816cac8e4df583ce8180721265bef71b7ce9eb",
+    "skills/global-growth-experiments/SKILL.md": "8f264f0f75f17b753e1185ecdad416e5dfca8bef10272c546dad22610cc08889",
     "skills/global-growth-experiments/agents/openai.yaml": "74550c69fcb828e8cbd38eda806a23d2a6eb7a876a9eeac38fc979711bb5e8de",
     "skills/global-growth-experiments/references/execution.md": "92293cf1107f559aea24c93e3b0679a167e0f0469dc1683618e8c512da2b8c9e",
     "skills/global-growth-experiments/references/experiment-design.md": "e42cd8e4b446bf423eaec4f2e79135ca5c77cb771c9f0aac037e5b63e28875f4",
